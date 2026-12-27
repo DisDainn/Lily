@@ -121,7 +121,7 @@
       const speedInput = document.getElementById("speedInput");
 
       // High-detail ASCII ramp from faint to dense
-      const RAMP = ` .\`^",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$";
+      const RAMP =  .\^",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$";
 
       let paused = false;
       let charSize = parseFloat(sizeInput.value);
@@ -493,7 +493,7 @@
           const r = Math.min(255, Math.floor(p.r * shade));
           const g = Math.min(255, Math.floor(p.g * shade));
           const b = Math.min(255, Math.floor(p.b * shade));
-          colBuf[idx] = `rgb(${r},${g},${b})`;
+          colBuf[idx] = rbg(${r},${g},${b});
         }
 
         // Ambient drifting pollen sparkles
@@ -526,7 +526,7 @@
         // Paint frame
         ctx.fillStyle = "#050608";
         ctx.fillRect(0, 0, width, height);
-        ctx.font = `${charSize}px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace`;
+        ctx.font = ${charSize}px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
         ctx.textBaseline = "top";
 
         for (let r = 0; r < rows; r++) {
