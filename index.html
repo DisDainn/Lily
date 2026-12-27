@@ -492,7 +492,7 @@
           const r = Math.min(255, Math.floor(p.r * shade));
           const g = Math.min(255, Math.floor(p.g * shade));
           const b = Math.min(255, Math.floor(p.b * shade));
-          colBuf[idx] = "rbg(" + r + "," + g + "," + b + ")";
+          colBuf[idx] = "rgb(" + r + "," + g + "," + b + ")";
         }
 
         // Ambient drifting pollen sparkles
@@ -525,7 +525,7 @@
         // Paint frame
         ctx.fillStyle = "#050608";
         ctx.fillRect(0, 0, width, height);
-        ctx.font = ${charSize}px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        ctx.font = charSize + "px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace";
         ctx.textBaseline = "top";
 
         for (let r = 0; r < rows; r++) {
