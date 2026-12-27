@@ -493,7 +493,7 @@
           const r = Math.min(255, Math.floor(p.r * shade));
           const g = Math.min(255, Math.floor(p.g * shade));
           const b = Math.min(255, Math.floor(p.b * shade));
-          colBuf[idx] = rbg(${r},${g},${b});
+          colBuf[idx] = "rbg(" + r + "," + g + "," + b + ")";
         }
 
         // Ambient drifting pollen sparkles
